@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<!-- 
+    Pradeep Kumar | 3D Artist Portfolio Website
+    Built with vanilla HTML5, CSS3, and JavaScript
+    GitHub Pages Ready - No dependencies required
+    Last Updated: 2026
+-->
+<html lang="en">
+<head>
+    <!-- Meta Information -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional 3D Artist Portfolio - Blender, Product Visualization, Game Assets">
+    <meta name="keywords" content="3D Art, Blender, Product Visualization, Game Assets, Portfolio">
+    <meta name="author" content="Pradeep Kumar">
+    
+    <!-- Page Title -->
+    <title>Pradeep Kumar | 3D Artist Portfolio</title>
+    
+    <!-- Google Fonts - Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS Stylesheet (Relative Path for GitHub Pages) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ========================================
+         NAVIGATION BAR - Fixed sticky navigation
+         ======================================== -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">
+                    <span class="logo-text">PK</span>
+                </a>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#portfolio" class="nav-link">Portfolio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#videos" class="nav-link">Videos</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========================================
+         HERO SECTION - Main landing area with CTA
+         ======================================== -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Pradeep Kumar</h1>
+            <p class="hero-subtitle">3D Artist | Blender | Product Visualization | Game Assets</p>
+            <p class="hero-description">Creating stunning 3D visuals and immersive game assets with precision and creativity</p>
+            <button class="cta-button" onclick="document.getElementById('portfolio').scrollIntoView({ behavior: 'smooth' })">
+                View Portfolio
+            </button>
+        </div>
+        <div class="hero-particles" id="particles"></div>
+    </section>
+
+    <!-- ========================================
+         ABOUT SECTION - Bio and skills showcase
+         ======================================== -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I'm a passionate 3D artist specializing in product visualization, game asset creation, and photorealistic rendering. 
+                        With expertise in Blender and modern 3D workflows, I transform ideas into compelling visual experiences.
+                    </p>
+                    <p>
+                        Whether it's creating stunning product renders for marketing, designing game-ready assets, or producing high-quality animations, 
+                        I deliver professional results that exceed expectations. My work combines technical precision with creative vision.
+                    </p>
+                </div>
+                <div class="skills-container">
+                    <h3>Core Skills</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">Blender</div>
+                        <div class="skill-item">3D Modelling</div>
+                        <div class="skill-item">Product Visualization</div>
+                        <div class="skill-item">Game Asset Creation</div>
+                        <div class="skill-item">Rendering</div>
+                        <div class="skill-item">Animation</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         PORTFOLIO SECTION - Gallery of projects
+         ======================================== -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Portfolio Gallery</h2>
+            <div class="portfolio-grid" id="portfolioGrid">
+                <!-- Portfolio items will be generated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         PROJECT MODAL - Popup viewer for projects
+         Displays full project details with navigation
+         ======================================== -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-nav">
+                <button class="modal-prev" id="modalPrev">&#10094;</button>
+                <button class="modal-next" id="modalNext">&#10095;</button>
+            </div>
+            <div class="modal-body">
+                <img id="modalImage" src="" alt="" class="modal-image">
+                <div class="modal-info">
+                    <h3 id="modalTitle"></h3>
+                    <p class="modal-category" id="modalCategory"></p>
+                    <p id="modalDescription"></p>
+                    <div class="modal-software">
+                        <strong>Software Used:</strong>
+                        <p id="modalSoftware"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================
+         VIDEO SHOWCASE - YouTube tutorials & demos
+         Includes Premiere Pro, After Effects, Blender
+         ======================================== -->
+    <section id="videos" class="videos">
+        <div class="container">
+            <h2 class="section-title">Animation & Turntable Showcase</h2>
+            <div class="videos-grid" id="videosGrid">
+                <!-- Video cards will be generated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         CONTACT SECTION - Social media & contact links
+         ======================================== -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <div class="contact-links">
+                        <a href="mailto:textyourpradeepkumar@gmail.com" class="contact-link">
+                            <span class="link-icon">✉</span>
+                            <span>Email</span>
+                        </a>
+                        <a href="https://youtube.com/@vaseegaran18?si=Je5Je7248OgCKcn4" target="_blank" class="contact-link">
+                            <span class="link-icon">▶</span>
+                            <span>YouTube</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/pradeepkumar18082004" target="_blank" class="contact-link">
+                            <span class="link-icon">in</span>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="https://www.instagram.com/vaseegaran_18/" target="_blank" class="contact-link">
+                            <span class="link-icon">📷</span>
+                            <span>Instagram</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         FOOTER - Copyright information
+         ======================================== -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Pradeep Kumar | 3D Artist Portfolio</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript - Handles interactivity, animations, and data (Relative Path) -->
+    <script src="script.js"></script>
+</body>
+</html>
+<!-- End of Pradeep Kumar Portfolio Website -->
